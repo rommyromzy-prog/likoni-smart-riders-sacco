@@ -51,7 +51,7 @@ export default function Hero() {
   href="/motorcycle-request"
   className="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-full text-lg font-semibold shadow-xl inline-block"
 >
-  Request Motorcycle
+ <maquee>Request Motorcycle</maquee> 
 </a>
       </motion.div>
 
