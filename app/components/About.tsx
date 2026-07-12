@@ -24,7 +24,10 @@ export default function About() {
           <p className="text-gray-600 text-lg max-w-3xl mx-auto leading-8">
             Likoni Smart Riders SACCO is committed to empowering riders and
             community members through savings, loans, and financial growth.
-            We believe in unity, innovation, and economic transformation.
+            We believe in unity, innovation, and economic transformation.We 
+            tend to help each and every BODABODA rider in LIKONI by offering 
+            our legit services.In occasions scenario we offer spectacular tents
+            and chairs which are truly affordable.
           </p>
         </motion.div>
 

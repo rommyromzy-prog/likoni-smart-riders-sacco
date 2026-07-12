@@ -18,10 +18,7 @@ export default function MembershipPage() {
     return;
   }
 
-  const message = <marquee>`*NEW MOTORCYCLE REQUEST*</marquee>
-
-
-  
+  const message = `*NEW MOTORCYCLE REQUEST*
 
 Name: ${name}
 Phone: ${phone}
