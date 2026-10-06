@@ -33,7 +33,7 @@ export default function Home() {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        phone: "254119853505",
+        phone: "0711299211",
         amount: 1,
       }),
     });
