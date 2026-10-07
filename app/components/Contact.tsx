@@ -86,7 +86,6 @@ const sendEmail = (e: React.FormEvent) => {
   href="tel:0711299211"
   className="text-orange-500 font-semibold hover:underline"
 >
-  0711299211
 </a>
 
 <a

@@ -22,6 +22,8 @@ export default function Hero() {
 
       <div className="absolute inset-0 bg-black/50"></div>
 
+      
+
       <motion.div
         initial={{ opacity: 0, y: 50 }}
         animate={{ opacity: 1, y: 0 }}
