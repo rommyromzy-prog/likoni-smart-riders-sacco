@@ -31,7 +31,7 @@ const sendEmail = (e: React.FormEvent) => {
 
         form.current?.reset();
       },
-      () => {
+      () => { 
         toast.error("Failed to send message.");
         setLoading(false);
       }
