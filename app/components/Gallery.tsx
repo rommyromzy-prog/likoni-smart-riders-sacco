@@ -1,15 +1,15 @@
-export default function Gallery() {
+export default function Gallery() {   
   return (
     <section className="px-8 py-20 bg-white">
       <div className="max-w-6xl mx-auto">
 
         <h2 className="text-4xl font-bold text-center text-blue-900 mb-12">
-          Our Gallery
+          SMART RIDERS PHOTOS
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
 
-          <img
+          <img56
             src="/images/gallery1.jpg"
             alt="SACCO Activity"
             className="rounded-2xl shadow-lg hover:scale-105 transition duration-300"

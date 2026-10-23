@@ -1,5 +1,4 @@
 "use client";
-
 import Loader from "./components/Loader";
 import { ToastContainer } from "react-toastify";
 // @ts-ignore
@@ -20,7 +19,6 @@ import Navbar from "./components/Navbar";
 import AOS from "aos";
 // @ts-ignore
 import "aos/dist/aos.css";
-
 export default function Home() {
 
   const [loading, setLoading] = useState(true);
