@@ -9,7 +9,7 @@ export default function Gallery() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
 
-          <img56
+          <img
             src="/images/gallery1.jpg"
             alt="SACCO Activity"
             className="rounded-2xl shadow-lg hover:scale-105 transition duration-300"
