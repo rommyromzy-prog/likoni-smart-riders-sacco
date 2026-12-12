@@ -1,5 +1,4 @@
-"use client";
-
+"use client"
 import { toast } from "react-toastify";
 import { motion } from "framer-motion";
 import { useRef, useState } from "react";
@@ -15,8 +14,7 @@ const sendEmail = (e: React.FormEvent) => {
 
   if (!form.current) return;
 
-  setLoading(true);
-
+  setLoading(true);  
   emailjs
     .sendForm(
       "service_zvr2tal",
@@ -98,7 +96,7 @@ const sendEmail = (e: React.FormEvent) => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 rounded-xl text-lg font-semibold transition duration-300"
+ className="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 rounded-xl text-lg font-semibold transition duration-300"
           >
             {loading ? "Sending..." : "Send Message"}
           </button>

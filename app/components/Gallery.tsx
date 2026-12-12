@@ -2,29 +2,28 @@ export default function Gallery() {
   return (
     <section className="px-8 py-20 bg-white">
       <div className="max-w-6xl mx-auto">
-
+ 
         <h2 className="text-4xl font-bold text-center text-blue-900 mb-12">
-          SMART RIDERS PHOTOS
+               SMART RIDERS PHOTOS
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
 
           <img
             src="/images/gallery1.jpg"
+
             alt="SACCO Activity"
             className="rounded-2xl shadow-lg hover:scale-105 transition duration-300"
           />
-
           <img
             src="/images/gallery2.jpg"
             alt="Community Meeting"
             className="rounded-2xl shadow-lg hover:scale-105 transition duration-300"
           />
-
           <img
             src="/images/gallery3.jpg"
-            alt="Members Gathering"
-            className="rounded-2xl shadow-lg hover:scale-105 transition duration-300"
+            alt="Members Gathering" 
+            className="rounded-2xl s/hadow-lg hover:scale-105 transition duration-300"
           />
 
           <img
